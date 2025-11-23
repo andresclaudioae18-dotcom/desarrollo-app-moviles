@@ -34,7 +34,24 @@ Esta aplicación móvil fue desarrollada con React Native y Expo, implementando 
 
 ## 🎥 Demo en Video
 
-[Ver demostración de la aplicación] https://www.youtube.com/shorts/2j1Tspzvs4Q
+[Ver demostración de la aplicación](): <!-- Reemplaza la URL con el enlace a Loom/YouTube -->
+
+## ✅ Funcionalidad añadida: TODO List
+
+Se implementó un sistema de tareas asociado a usuarios autenticados. Resumen:
+
+- Crear tareas con: título, foto (cámara o galería) y la ubicación desde donde se creó la tarea.
+- Eliminar tareas.
+- Marcar tareas como completadas/no completadas.
+- Cada tarea está asociada al usuario que inició sesión y sólo es visible por ese usuario.
+- Las tareas se persisten localmente usando `AsyncStorage`. Las fotos se guardan en el sistema de archivos local mediante `expo-file-system`.
+
+Rutas principales (file-based routing con Expo Router):
+
+- `/(tabs)/todos` — Lista de tareas del usuario.
+- `/(tabs)/todos/new` — Formulario para crear una tarea.
+
+Reemplaza el enlace de la demo arriba con tu enlace a Loom/YouTube para incluir el video corto solicitado.
 
 ## 🧑‍💻 Desarrollo
 

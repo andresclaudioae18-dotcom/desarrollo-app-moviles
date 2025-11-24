@@ -1,6 +1,16 @@
 import type { PropsWithChildren, ReactElement } from 'react';
+<<<<<<< HEAD
 import { StyleSheet, ScrollView, View } from 'react-native';
 import React from 'react';
+=======
+import { StyleSheet } from 'react-native';
+import Animated, {
+  interpolate,
+  useAnimatedRef,
+  useAnimatedStyle,
+  useScrollOffset,
+} from 'react-native-reanimated';
+>>>>>>> 006c0b48daaf63cb9153b5a9a02192a880686672
 
 import { ThemedView } from '@/components/themed-view';
 import { useColorScheme } from '@/hooks/use-color-scheme';
@@ -20,6 +30,7 @@ export default function ParallaxScrollView({
 }: Props) {
   const backgroundColor = useThemeColor({}, 'background');
   const colorScheme = useColorScheme() ?? 'light';
+<<<<<<< HEAD
 
   return (
     <ScrollView style={{ backgroundColor, flex: 1 }} scrollEventThrottle={16}>
@@ -28,6 +39,42 @@ export default function ParallaxScrollView({
       </View>
       <ThemedView style={styles.content}>{children}</ThemedView>
     </ScrollView>
+=======
+  const scrollRef = useAnimatedRef<Animated.ScrollView>();
+  const scrollOffset = useScrollOffset(scrollRef);
+  const headerAnimatedStyle = useAnimatedStyle(() => {
+    return {
+      transform: [
+        {
+          translateY: interpolate(
+            scrollOffset.value,
+            [-HEADER_HEIGHT, 0, HEADER_HEIGHT],
+            [-HEADER_HEIGHT / 2, 0, HEADER_HEIGHT * 0.75]
+          ),
+        },
+        {
+          scale: interpolate(scrollOffset.value, [-HEADER_HEIGHT, 0, HEADER_HEIGHT], [2, 1, 1]),
+        },
+      ],
+    };
+  });
+
+  return (
+    <Animated.ScrollView
+      ref={scrollRef}
+      style={{ backgroundColor, flex: 1 }}
+      scrollEventThrottle={16}>
+      <Animated.View
+        style={[
+          styles.header,
+          { backgroundColor: headerBackgroundColor[colorScheme] },
+          headerAnimatedStyle,
+        ]}>
+        {headerImage}
+      </Animated.View>
+      <ThemedView style={styles.content}>{children}</ThemedView>
+    </Animated.ScrollView>
+>>>>>>> 006c0b48daaf63cb9153b5a9a02192a880686672
   );
 }
 

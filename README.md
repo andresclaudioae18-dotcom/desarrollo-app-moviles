@@ -1,6 +1,7 @@
-# Aplicación React Native con Expo - Evaluación 1
+# Aplicación React Native con Expo - Evaluación 2
 
-Esta aplicación móvil fue desarrollada con React Native y Expo, implementando TypeScript, gestión de estado y navegación con Expo Router.
+Esta aplicación móvil fue desarrollada con React Native y Expo, implementando TypeScript, gestión de estado y navegación con Expo Router. Esta versión fue desarrollada como parte 
+de la Evaluación 2 de Desarrollo App Moviles
 
 ## 🚀 Características
 
@@ -22,6 +23,8 @@ Esta aplicación móvil fue desarrollada con React Native y Expo, implementando 
 - **Navegación por Tabs**
   - Tab Home: Pantalla principal con mensaje de bienvenida
   - Tab Perfil: Muestra el email ingresado en el login
+  - Tab Todos/New: Pestaña para crear tareas
+  - Tab Todos/Index: Pestaña para ver el listado de tareas creadas (solo visibles para el usuario que las creó)
 
 ## 🛠️ Tecnologías Utilizadas
 
@@ -34,7 +37,7 @@ Esta aplicación móvil fue desarrollada con React Native y Expo, implementando 
 
 ## 🎥 Demo en Video
 
-[Ver demostración de la aplicación](): <!-- Reemplaza la URL con el enlace a Loom/YouTube -->
+[Ver demostración de la aplicación](https://youtube.com/shorts/qSxgVxteBVE): 
 
 ## ✅ Funcionalidad añadida: TODO List
 
@@ -51,11 +54,10 @@ Rutas principales (file-based routing con Expo Router):
 - `/(tabs)/todos` — Lista de tareas del usuario.
 - `/(tabs)/todos/new` — Formulario para crear una tarea.
 
-Reemplaza el enlace de la demo arriba con tu enlace a Loom/YouTube para incluir el video corto solicitado.
 
 ## 🧑‍💻 Desarrollo
 
-Este proyecto fue desarrollado como parte de la Evaluación 1 del curso de Desarrollo de Aplicaciones Móviles en CIISA.
+Este proyecto fue desarrollado como parte de la Evaluación 2 del curso de Desarrollo de Aplicaciones Móviles en IPSS.
 
 ## ⚙️ Instrucciones de Uso
 
